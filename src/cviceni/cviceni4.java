@@ -22,10 +22,12 @@ public class cviceni4 {
                 {"Z", "Zlinsky kraj"}
         };
         char pismeno = spz.charAt(1);
+        String kraj = "Neznamy kraj";
         for (int i = 0; i < kraje.length; i++) {
             if (pismeno == kraje[i][0].charAt(0)) {
-                System.out.println(kraje[i][1]);
+                kraj = kraje[i][1];
             }
         }
+        System.out.println(kraj);
     }
 }
