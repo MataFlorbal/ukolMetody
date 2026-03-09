@@ -9,7 +9,8 @@ public class cviceni2 {
     public static void vypisMin(int []pole){
         int min = pole[0];
         for (int i = 1; i < pole.length; i++) {
-            if (pole[i] < min){min = pole[i];
+            if (pole[i] < min){
+                min = pole[i];
             }
         }
         System.out.println("Nejmensi hodnota: " + min);
